@@ -21,12 +21,12 @@ Ik heb een Lighthouse test gedaan om te onderzoeken wat de performance is van de
 ## Wat is er niet goed aan de performance per punt?
 
 - JavaScript-uitvoeringstijd verminderen: Momenteel duurt het uitvoeren van JavaScript 5,8 seconden. Dit kan worden verminderd om de paginalaadprestaties te verbeteren.
-- Minimaliseer werk op de hoofdthread: Er wordt momenteel 8,1 seconden besteed aan taken op de hoofdthread van de browser, wat de responsiviteit van de pagina kan vertragen. Dit moet worden verminderd.
+- Minimaliseer werk op de hoofdthread: Er wordt momenteel 8,1 seconden besteed aan taken op de hoofdthread van de browser, wat de responsiveness van de pagina kan vertragen. Dit moet worden verminderd.
 - Gebruik next-gen formaten voor afbeeldingen: Het gebruik van moderne afbeeldingsformaten kan de paginagrootte verminderen en de laadtijd verkorten met een mogelijke besparing van 425 KiB.
 - Elimineer render-blocking resources: Het elimineren van bronnen die het renderen van de pagina vertragen, kan de laadtijd verbeteren met een mogelijke besparing van 80 milliseconden.
 - Afbeeldingen op de juiste grootte gebruiken: Het optimaliseren van de grootte van afbeeldingen kan de paginagrootte verminderen met een mogelijke besparing van 214 KiB.
 - Voorkom het herstellen van de back/forward cache: Er zijn 3 redenen waarom de back/forward cache niet kan worden hersteld. Dit kan de gebruikerservaring negatief beïnvloeden.
-- JavaScript minimaliseren: Door JavaScript te minimaliseren, kan de paginagrootte worden verminderd met een mogelijke besparing van 187 KiB.
+- JavaScript minimaliseren: Door JavaScript te minimaliseren, kan de paginagrootte worden verminderd met een mogelijke besparing van 187 KiB. Haal dus onnodige Javascript code weg zodat er minder geladen hoeft te worden.
 - Efficiënte caching van statische bronnen: Optimaliseer het cachebeleid voor statische bronnen om de laadtijd te verkorten.
 - Uitgestelde afbeeldingen buiten het scherm: Het uitstellen van het laden van afbeeldingen buiten het zicht kan de paginagrootte verminderen met een mogelijke besparing van 13 KiB.
 - Efficiënte codering van afbeeldingen: Door afbeeldingen efficiënter te coderen, kan de paginagrootte worden verminderd met een mogelijke besparing van 6 KiB.
