@@ -1,6 +1,5 @@
-## Testen van afbeeldingen op Pinterest
+## Testen van de afbeeldingen
 Voor deze test heb ik weer de instellingen van mijn webbrowser aangepast om afbeeldingen niet te laden en vervolgens de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest eruit zou zien en zou functioneren zonder afbeeldingen.
-
 
 ## Resultaten
 Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar de belangrijkste visuele inhoud ontbrak. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
