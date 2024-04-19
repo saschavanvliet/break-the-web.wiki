@@ -1,11 +1,4 @@
-## JavaScript en web usability
-JS is een programeertaal die vaak wordt gebruikt om interactieve elementen en functionaliteiten aan websites toe te voegen. Zo kan je dus dynamische inhoud creëren. Voor web usability speelt JS een belangrijke rol omdat het kan bijdragen aan een verbeterde gebruikerservaring. Door JS te gebruiken, kan je websites namelijk dynamiuscher maken en interactie met de gebruiker mogelijk maken zonder dat de pagina opnieuw hoeft te reloaden. Dit kan de gebruikerservaring verbeteren doordat de gebruiker logisch en efficient kan navigeren, de inhoud sneller kan worden geladen en gebruikers de mogelijkheid te bieden om direct te reageren op acties.
-
-[Lees hier meer over in dit artikel](https://medium.com/weekly-webtips/how-javascript-and-its-frameworks-will-enhance-the-web-app-user-experience-33eda587f40c)
-
-## Technieken voor het verbeteren van de UX met JS
-Details
-Testen JS functionaliteit op Pinterest
+## Testen JS op functionaliteit 
 Voor de Javascript test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en de website Pinterest bezocht. Hierdoor kon ik zien of Pinterest in staat is om de functionaliteiten van de website te behouden wanneer Javascript uit zou staan.
 
 <img width="938" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/ec1a1109-c1f5-4301-9d95-1c31f4420fda">
