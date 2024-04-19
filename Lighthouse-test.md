@@ -2,7 +2,7 @@ Ik heb een Lighthouse test gedaan om te onderzoeken wat de performance is van de
 
 <img width="341" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/44e85d9f-cbc7-4288-b1be-33f2f9dc4655">
 
-Prestatietestscores worden vaak beïnvloed door verschillende factoren, waaronder de complexiteit van de website, de optimalisatie van de code, de serverrespons en andere technische aspecten. De belangrijkste redenen waarom Pinterest zo'n lage score heeft zijn de volgende:
+## De belangrijkste redenen waarom Pinterest zo'n lage score heeft zijn de volgende:
 
 - Grote hoeveelheid inhoud: Pinterest staat bekend om zijn enorme hoeveelheid afbeeldingen en inhoud. Als de website veel afbeeldingen en andere media bevat, kan dit de laadtijd van de pagina vertragen en de prestaties negatief beïnvloeden.
 - Gebruik van externe bronnen: Als Pinterest veel externe bronnen zoals scripts, stijlbladen of afbeeldingen van derden laadt, kan dit de prestaties beïnvloeden, vooral als deze bronnen traag laden of veel verzoeken vereisen.
