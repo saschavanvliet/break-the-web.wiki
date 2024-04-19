@@ -7,3 +7,5 @@ Ik heb een Lighthouse test gedaan om te onderzoeken wat de performance is van de
 <img width="344" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/d61e440e-4dea-4554-a836-43cb249048e1">
 
 <img width="341" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/9d5958d6-6454-4aa0-b7ef-990d0b89dfc8">
+
+<img width="343" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0a06294a-0ebd-46a3-beb5-cebdc6b1c595">
