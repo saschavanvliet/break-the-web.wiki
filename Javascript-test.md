@@ -6,18 +6,18 @@ JS is een programeertaal die vaak wordt gebruikt om interactieve elementen en fu
 ## Technieken voor het verbeteren van de UX met JS
 Details
 Testen JS functionaliteit op Pinterest
-Voor mijn test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest en zijn functionaliteiten zouden reageren zonder JavaScript.
+Voor de Javascript test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en de website Pinterest bezocht. Hierdoor kon ik zien of Pinterest in staat is om de functionaliteiten van de website te behouden wanneer Javascript uit zou staan.
 
 <img width="938" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/ec1a1109-c1f5-4301-9d95-1c31f4420fda">
 
 ## Resultaten
-Toen JS was uitgeschakeld, merkte ik op dat de hele site niet werd weergegeven. Belangrijke functionaliteiten zoals het scrollen door pins, het openen van afbeeldingen en het gebruik van de zoekfunctie waren niet beschikbaar. Dit kan komen doordat Pinterest sterk afhankelijk is van JS voor het laden van inhoud en het mogelijk maken van interactieve elementen.
+Toen JS was uitgeschakeld, merkte ik op dat de hele site niet werd weergegeven. Belangrijke functionaliteiten zoals het scrollen door pins, het openen van afbeeldingen en het gebruik van de zoekfunctie waren niet beschikbaar. Dit kan komen doordat Pinterest sterk afhankelijk is van JS voor het laden van inhoud en het mogelijk maken van interactieve elementen. Bepaalde filmpjes werden echter wel weergegeven wat ik apart vond.
 
 
 ## Conclusie
-Het uitschakelen van JS had grote impact op de functionaliteit en gebruikerservaring van Pinterest. Dit benadrukt hoe belangrijk het is om alternatieve oplossingen te bedenken voor gebruikers die JS hebben uitgeschakeld of geblokkeerd.
+Het uitschakelen van JS had een grote impact op de functionaliteit en gebruikerservaring van Pinterest. Dit benadrukt hoe belangrijk het is om alternatieve oplossingen te bedenken voor gebruikers die JS hebben uitgeschakeld of geblokkeerd.
 
-Hierom is progressive enhancement super belangrijk en moet je kijken naar een breder publiek en er voor proberen te zorgen dat ten minste de basis functionaliteiten werken ondanks dat JS niet ingeschakeld is.
+Je ziet dus eigenlijk dat Pinterest niet voldoet aan de eisen van progressive enhancement. Het is super belangrijk en je moet kijken naar een breder publiek om ervoor te zorgen dat ten minste de basis functionaliteiten werken ondanks dat JS niet ingeschakeld is.
 
 
 
