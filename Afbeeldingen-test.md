@@ -11,4 +11,4 @@ Het uitschakelen van het laden van afbeeldingen had invloed op de visuele inhoud
 ## Oplossingen?
 Het gebruiken van alt teksten en beschrijvende titels voor afbeeldingen, zodat de gebruikers begrijpen waar de afbeelding over gaat, ondanks dat ze het niet kunnen zien.
 
-Waarschuw meldingen, gebruikers informeren over langzame laadtijden van afbeeldingen en sugessties bieden om de ervaring te verbeteren. Bvb doormiddel van waarschuwingsberichten of tips.
+Waarschuw meldingen, gebruikers informeren over langzame laadtijden van afbeeldingen en suggesties bieden om de ervaring te verbeteren. Bijvoorbeeld doormiddel van waarschuwingsberichten of tips.
