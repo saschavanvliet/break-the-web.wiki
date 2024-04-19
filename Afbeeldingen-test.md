@@ -1,0 +1,15 @@
+Testen van afbeeldingen op Pinterest
+Voor deze test heb ik weer de instellingen van mijn webbrowser aangepast om afbeeldingen niet te laden en vervolgens de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest eruit zou zien en zou functioneren zonder afbeeldingen.
+
+
+Resultaten
+Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar de belangrijkste visuele inhoud ontbrak. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
+
+
+Conclusie
+Het uitschakelen van het laden van afbeeldingen had invloed op de visuele inhoud en gebruikerservaring van Pinterest. Het benadrukt het belang van goed gebruik van afbeeldingen. Het optimaliseren van afbeeldingen en het toevoegen van alternatieve tekst zijn belangrijke technieken voor een betere gebruikerservaring, vooral voor gebruikers met beperkte toegang tot visuele inhoud.
+
+Oplossingen?
+Het gebruiken van alt teksten en beschrijvende titels voor afbeeldingen, zodat de gebruikers begrijpen waar de afbeelding over gaat, ondanks dat ze het niet kunnen zien.
+
+Waarschuw meldingen, gebruikers informeren over langzame laadtijden van afbeeldingen en sugessties bieden om de ervaring te verbeteren. Bvb doormiddel van waarschuwingsberichten of tips.
