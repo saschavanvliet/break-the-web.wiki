@@ -2,7 +2,7 @@
 Voor deze test heb ik weer de instellingen van mijn webbrowser aangepast om afbeeldingen niet te laden en vervolgens de website Pinterest bezocht. Hierdoor wilde ik zien hoe Pinterest eruit zou zien en zou functioneren zonder afbeeldingen.
 
 ## Resultaten
-Zonder afbeeldingen geladen, zag ik dat Pinterest nog steeds functioneerde, maar de belangrijkste visuele inhoud ontbrak. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
+De afbeeldingen laadden helaas niet, maar de filmpjes wel. Pinterest gaat echter om de inhoud en de afbeeldingen, dus het is niet progressive enhanced wanneer de afbeeldingen niet laden. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
 <img width="940" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0ee36874-ad1b-42d5-abcc-07cf45045f12">
 
 ## Conclusie
