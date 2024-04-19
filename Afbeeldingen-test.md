@@ -3,6 +3,7 @@ Als je een afbeeldingen test wil doen moet je de afbeeldingen uitschakelen. Hier
 
 ## Resultaten
 De afbeeldingen laadden helaas niet, maar de filmpjes wel. Pinterest gaat echter om de inhoud en de afbeeldingen, dus het is niet progressive enhanced wanneer de afbeeldingen niet laden. In plaats van afbeeldingen zag ik kleuren en kleine pictogrammen die aangaven dat er een afbeelding ontbrak. Ook de profielfoto's werden niet weergegeven. Er was geen alternatieve tekst beschikbaar om de ontbrekende afbeeldingen te beschrijven.
+
 <img width="940" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0ee36874-ad1b-42d5-abcc-07cf45045f12">
 
 ## Conclusie
