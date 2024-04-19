@@ -18,7 +18,7 @@ Prestatietestscores worden vaak beïnvloed door verschillende factoren, waaronde
 
 <img width="343" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0a06294a-0ebd-46a3-beb5-cebdc6b1c595">
 
-Hier zie je per punt wat er niet goed is aan de performance:
+## Wat is er niet goed aan de performance per punt?
 
 - JavaScript-uitvoeringstijd verminderen: Momenteel duurt het uitvoeren van JavaScript 5,8 seconden. Dit kan worden verminderd om de paginalaadprestaties te verbeteren.
 - Minimaliseer werk op de hoofdthread: Er wordt momenteel 8,1 seconden besteed aan taken op de hoofdthread van de browser, wat de responsiviteit van de pagina kan vertragen. Dit moet worden verminderd.
