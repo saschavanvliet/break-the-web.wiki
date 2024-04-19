@@ -10,7 +10,15 @@ Prestatietestscores worden vaak beïnvloed door verschillende factoren, waaronde
 - Serverrespons: De responstijd van de servers van Pinterest kan invloed hebben op de prestaties van de website. Als de servers langzaam reageren op verzoeken, kan dit de laadtijd van de pagina vertragen.
 - Apparaat en netwerkverbinding: De prestatietestscores kunnen ook variëren afhankelijk van het apparaat en de netwerkverbinding die wordt gebruikt om de website te openen. Een snelle internetverbinding en een krachtig apparaat zullen over het algemeen betere prestaties laten zien dan een trage verbinding of een oudere apparaat.
 
-Hier zie je per punt wat er niet goed is aan de performance>
+<img width="339" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/a7118440-e4d8-4618-b2ad-8e22c020f534">
+
+<img width="344" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/d61e440e-4dea-4554-a836-43cb249048e1">
+
+<img width="341" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/9d5958d6-6454-4aa0-b7ef-990d0b89dfc8">
+
+<img width="343" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0a06294a-0ebd-46a3-beb5-cebdc6b1c595">
+
+Hier zie je per punt wat er niet goed is aan de performance:
 
 - JavaScript-uitvoeringstijd verminderen: Momenteel duurt het uitvoeren van JavaScript 5,8 seconden. Dit kan worden verminderd om de paginalaadprestaties te verbeteren.
 - Minimaliseer werk op de hoofdthread: Er wordt momenteel 8,1 seconden besteed aan taken op de hoofdthread van de browser, wat de responsiviteit van de pagina kan vertragen. Dit moet worden verminderd.
@@ -31,11 +39,3 @@ Hier zie je per punt wat er niet goed is aan de performance>
 - Gebruikers Timing-markeringen en metingen: Er zijn 11 gebruikerstiming-markeringen en -metingen beschikbaar voor verdere analyse van de paginaprestaties.
 - Vermijd het ketenen van kritieke verzoeken: Het ketenen van kritieke verzoeken kan de paginalaadprestaties verminderen. Er zijn momenteel 39 ketens gevonden die moeten worden aangepakt.
 - Minimaliseer het gebruik van externe partijen: Het gebruik van externe partijen kan de paginalaadprestaties verminderen. Het externe codeblok blokkeerde de hoofdthread gedurende 0 milliseconden.
-
-<img width="339" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/a7118440-e4d8-4618-b2ad-8e22c020f534">
-
-<img width="344" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/d61e440e-4dea-4554-a836-43cb249048e1">
-
-<img width="341" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/9d5958d6-6454-4aa0-b7ef-990d0b89dfc8">
-
-<img width="343" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0a06294a-0ebd-46a3-beb5-cebdc6b1c595">
