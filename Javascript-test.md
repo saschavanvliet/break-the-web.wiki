@@ -12,7 +12,7 @@ Voor mijn test heb ik JS uitgeschakeld in de instellingen van mijn webbrowser en
 
 ## Resultaten
 Toen JS was uitgeschakeld, merkte ik op dat de hele site niet werd weergegeven. Belangrijke functionaliteiten zoals het scrollen door pins, het openen van afbeeldingen en het gebruik van de zoekfunctie waren niet beschikbaar. Dit kan komen doordat Pinterest sterk afhankelijk is van JS voor het laden van inhoud en het mogelijk maken van interactieve elementen.
-<img width="940" alt="image" src="https://github.com/saschavanvliet/break-the-web/assets/144007519/0ee36874-ad1b-42d5-abcc-07cf45045f12">
+
 
 ## Conclusie
 Het uitschakelen van JS had grote impact op de functionaliteit en gebruikerservaring van Pinterest. Dit benadrukt hoe belangrijk het is om alternatieve oplossingen te bedenken voor gebruikers die JS hebben uitgeschakeld of geblokkeerd.
